@@ -1,0 +1,1 @@
+// JavaScipt -> add functionality to web pages
